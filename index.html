@@ -68,7 +68,7 @@
       </div>
       <div class="hero-stats">
         <div class="stat-item">
-          <span class="stat-num" data-count="15">0</span>
+          <span class="stat-num" data-count="13">0</span>
           <span class="stat-label">Repositories</span>
         </div>
         <div class="stat-divider"></div>
@@ -124,7 +124,7 @@
             My journey spans across multiple domains — from training deep learning models for computer vision to designing RTL circuits in Verilog for VLSI applications. I've competed in hackathons at prestigious institutions including <strong>IIT Tirupati</strong> and <strong>JNTU Vijayanagaram</strong>.
           </p>
           <p>
-            Whether it's a CLI tool for expense tracking in Java, a real-time human detection system using YOLOv8, or aerial infrastructure mapping from drone imagery — I bring curiosity, precision, and creativity to every project.
+            Whether it's a FIFO buffer in Verilog, a real-time human detection system using YOLOv8, or a supportive AI chatbot — I bring curiosity, precision, and creativity to every project.
           </p>
           <div class="about-highlights">
             <div class="highlight-card">
@@ -292,13 +292,12 @@
         <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
         <button class="filter-btn" data-filter="ai" id="filter-ai">AI / ML</button>
         <button class="filter-btn" data-filter="hardware" id="filter-hardware">Hardware</button>
-        <button class="filter-btn" data-filter="software" id="filter-software">Software</button>
       </div>
 
       <div class="projects-grid" id="projects-grid">
 
         <!-- Synchronous FIFO Design -->
-        <article class="project-card" data-category="hardware" data-delay="300">
+        <article class="project-card featured" data-category="hardware" data-delay="300">
           <div class="project-glow"></div>
           <div class="project-top">
             <div class="project-badge">🆕 RTL to FPGA</div>
@@ -360,29 +359,6 @@
             <span class="ptag">ALU</span>
             <span class="ptag">Arty A7</span>
             <span class="ptag">RTL</span>
-          </div>
-        </article>
-
-        <!-- Aerial Infrastructure Detection -->
-        <article class="project-card featured" data-category="ai" data-delay="0">
-          <div class="project-glow"></div>
-          <div class="project-top">
-            <div class="project-badge">🏆 Hackathon Project</div>
-            <div class="project-links">
-              <a href="https://github.com/Siddardhapoldasu/-Aerial-Infrastructure-Detection" target="_blank" class="project-link" aria-label="GitHub">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </div>
-          <div class="project-icon-area">🛸</div>
-          <h3 class="project-title">Aerial Infrastructure Detection</h3>
-          <p class="project-desc">AI-based geospatial intelligence for the <strong>Geo-Intel Hackathon (IIT Tirupati)</strong>. Extracts and maps rural infrastructure from drone imagery using deep learning and GIS workflows.</p>
-          <div class="project-tags">
-            <span class="ptag">Python</span>
-            <span class="ptag">Deep Learning</span>
-            <span class="ptag">GIS</span>
-            <span class="ptag">Drone Imagery</span>
-            <span class="ptag">IIT Tirupati</span>
           </div>
         </article>
 
@@ -470,28 +446,6 @@
             <span class="ptag">Embedded</span>
             <span class="ptag">Arduino</span>
             <span class="ptag">Robotics</span>
-          </div>
-        </article>
-
-        <!-- Expense Tracker CLI -->
-        <article class="project-card" data-category="software" data-delay="500">
-          <div class="project-glow"></div>
-          <div class="project-top">
-            <div class="project-badge">📊 CLI Tool</div>
-            <div class="project-links">
-              <a href="https://github.com/Siddardhapoldasu/Expense-Tracker-CLI" target="_blank" class="project-link" aria-label="GitHub">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </div>
-          <div class="project-icon-area">💰</div>
-          <h3 class="project-title">Expense Tracker CLI</h3>
-          <p class="project-desc">A robust Java CLI application to track personal expenses with <strong>CSV persistence</strong>. Clean architecture with full CRUD operations for financial management.</p>
-          <div class="project-tags">
-            <span class="ptag">Java</span>
-            <span class="ptag">CLI</span>
-            <span class="ptag">CSV</span>
-            <span class="ptag">OOP</span>
           </div>
         </article>
 
