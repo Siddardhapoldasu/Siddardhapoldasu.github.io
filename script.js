@@ -37,7 +37,7 @@ class Particle {
     this.speedX = (Math.random() - 0.5) * 0.4;
     this.speedY = (Math.random() - 0.5) * 0.4;
     this.opacity = Math.random() * 0.5 + 0.1;
-    this.hue = Math.random() > 0.6 ? 230 : (Math.random() > 0.5 ? 270 : 190);
+    this.hue = Math.random() > 0.7 ? 35 : 155;
   }
 
   update() {
@@ -53,7 +53,7 @@ class Particle {
     ctx.globalAlpha = this.opacity;
     ctx.fillStyle = `hsl(${this.hue}, 70%, 65%)`;
     ctx.beginPath();
-    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.rect(this.x - this.size, this.y - this.size, this.size * 2.5, this.size * 2.5);
     ctx.fill();
     ctx.restore();
   }
@@ -76,10 +76,11 @@ function drawConnections() {
         const alpha = (1 - dist / maxDist) * 0.12;
         ctx.save();
         ctx.globalAlpha = alpha;
-        ctx.strokeStyle = '#6366f1';
+        ctx.strokeStyle = '#10b981';
         ctx.lineWidth = 0.5;
         ctx.beginPath();
         ctx.moveTo(particles[i].x, particles[i].y);
+        ctx.lineTo(particles[j].x, particles[i].y);
         ctx.lineTo(particles[j].x, particles[j].y);
         ctx.stroke();
         ctx.restore();
@@ -148,9 +149,9 @@ const phrases = [
   'Computer Vision Apps',
   'Embedded Systems',
   'VLSI Designs',
-  'Java Applications',
-  'Deep Learning Models',
-  'Intelligent Solutions'
+  'Verilog Testbenches',
+  'FPGA Implementations',
+  'RTL Modules'
 ];
 
 let phraseIndex = 0;
@@ -186,19 +187,18 @@ setTimeout(typeEffect, 800);
 
 // === CODE WINDOW ANIMATION ===
 const codeLines = [
-  '<span style="color:#8b5cf6">class</span> <span style="color:#06b6d4">Siddardha</span>:',
-  '  <span style="color:#6366f1">name</span> = <span style="color:#10b981">"Siddardha Poldasu"</span>',
-  '  <span style="color:#6366f1">role</span> = <span style="color:#10b981">"AI/ML Engineer"</span>',
-  '  <span style="color:#6366f1">skills</span> = [',
-  '    <span style="color:#10b981">"Python"</span>, <span style="color:#10b981">"Java"</span>,',
-  '    <span style="color:#10b981">"C++"</span>, <span style="color:#10b981">"Verilog"</span>,',
-  '    <span style="color:#10b981">"YOLOv8"</span>, <span style="color:#10b981">"GIS"</span>',
-  '  ]',
-  '',
-  '  <span style="color:#8b5cf6">def</span> <span style="color:#06b6d4">passion</span>():',
-  '    <span style="color:#8b5cf6">return</span> <span style="color:#10b981">"Building the future"</span>',
-  '',
-  '<span style="color:#475569"># Output: 🚀 Let\'s connect!</span>',
+  '<span style="white-space:pre">module siddardha;</span>',
+  '<span style="white-space:pre">  // ECE undergraduate</span>',
+  '<span style="white-space:pre">  string role  = "VLSI / RTL";</span>',
+  '<span style="white-space:pre">  string hdl   = "Verilog";</span>',
+  '<span style="white-space:pre">  string code  = "C, Python";</span>',
+  '<span style="white-space:pre">  string tools = "Vivado, Icarus";</span>',
+  '<span style="white-space:pre"></span>',
+  '<span style="white-space:pre">  initial begin</span>',
+  '<span style="white-space:pre">    $display("GATE 2026 qualified");</span>',
+  '<span style="white-space:pre">    $display("Let\'s connect!");</span>',
+  '<span style="white-space:pre">  end</span>',
+  '<span style="white-space:pre">endmodule</span>',
 ];
 
 const codeDisplay = document.getElementById('code-display');
@@ -233,7 +233,7 @@ function animateCounter(el) {
   const timer = setInterval(() => {
     current += step;
     if (current >= target) {
-      el.textContent = target + '+';
+      el.textContent = target;
       clearInterval(timer);
     } else {
       el.textContent = Math.floor(current);
@@ -340,7 +340,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 // === HIGHLIGHT CARDS HOVER GLOW ===
 document.querySelectorAll('.highlight-card, .contact-card').forEach(card => {
   card.addEventListener('mouseenter', () => {
-    card.style.background = 'rgba(99, 102, 241, 0.06)';
+    card.style.background = 'rgba(16, 185, 129, 0.06)';
   });
   card.addEventListener('mouseleave', () => {
     card.style.background = '';
@@ -361,5 +361,5 @@ document.querySelectorAll('.project-card').forEach(card => {
 });
 
 // === INIT ===
-console.log('%c✨ Siddardha Poldasu Portfolio', 'color: #6366f1; font-size: 16px; font-weight: bold;');
+console.log('%c✨ Siddardha Poldasu Portfolio', 'color: #10b981; font-size: 16px; font-weight: bold;');
 console.log('%cBuilt with pure HTML, CSS & JS 🚀', 'color: #94a3b8; font-size: 12px;');
