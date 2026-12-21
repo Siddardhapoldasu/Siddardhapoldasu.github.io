@@ -312,16 +312,13 @@ const toast = document.getElementById('toast');
 
 form.addEventListener('submit', (e) => {
   e.preventDefault();
-  const btn = document.getElementById('send-message-btn');
-  btn.textContent = 'Sending...';
-  btn.disabled = true;
-
-  setTimeout(() => {
-    form.reset();
-    btn.textContent = 'Send Message';
-    btn.disabled = false;
-    showToast();
-  }, 1200);
+  const name = document.getElementById('name-input').value;
+  const email = document.getElementById('email-input').value;
+  const message = document.getElementById('message-input').value;
+  const subject = encodeURIComponent('Portfolio message from ' + name);
+  const body = encodeURIComponent(message + '\n\nReply to: ' + email);
+  window.location.href = `mailto:siddardhapoldasu@gmail.com?subject=${subject}&body=${body}`;
+  showToast();
 });
 
 function showToast() {
